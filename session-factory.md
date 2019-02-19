@@ -1,4 +1,39 @@
-Verschiedene Ansätze:
+# Scala Ansatz
+
+Verschiedene Ansätze, alle untergebracht in:
+
+    object HibernateUtil {
+
+        private var sessionFactory: SessionFactory = null
+
+        def buildSessionFactory(classes: List[Class[_]]) = {
+            try {
+                
+                // ----- Ansätze von unten -----
+
+                // return
+                //return sessionFactory.buildSessionFactory
+                this.sessionFactory = sessionFactory.buildSessionFactory
+
+            } catch {
+                case ex: Throwable => {
+                    // Make sure you log the exception, as it might be swallowed
+                    System.err.println("Initial SessionFactory creation failed.\r\n" + ex)
+                    throw new ExceptionInInitializerError(ex)
+                }
+            }
+        }
+
+        def getSessionFactory: SessionFactory = sessionFactory
+
+        def shutdown(): Unit = {
+            // Close caches and connection pools
+            getSessionFactory.close()
+        }
+
+    }
+
+Reflection in Scala jedoch unzureichend und nicht voll funktionsfähig.
 
 ## aus `hibernate.cfg.xml` erzeugen
 
@@ -36,7 +71,7 @@ Verschiedene Ansätze:
     prop.setProperty("hibernate.connection.driver_class", "com.mysql.cj.jdbc.Driver")
     prop.setProperty("hibernate.connection.url", "jdbc:mysql://localhost:3306/scroll?serverTimezone=UTC")
     prop.setProperty("hibernate.connection.username", "scroll")
-    prop.setProperty("hibernate.connection.password", "geheim100")
+    prop.setProperty("hibernate.connection.password", "geheim")
     //prop.setProperty("hibernate.connection.pool_size", "1")
     prop.setProperty("hibernate.dialect", "org.hibernate.dialect.MySQL5InnoDBDialect")
     prop.setProperty("hibernate.show_sql", "true")
@@ -50,3 +85,7 @@ Verschiedene Ansätze:
         sessionFactory.addAnnotatedClass(annotatedClass)
     }
     return sessionFactory.buildSessionFactory
+
+# Java Ansatz
+
+Da die Reflection in Scala unzureichend ist, folgten einige Java Ansätze. Diese befinden sich zusammen mit der finalen Lösung in den Klassen `SessionFactory` und `HibernateConfig`.
