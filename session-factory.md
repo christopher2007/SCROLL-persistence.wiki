@@ -2,6 +2,7 @@
 
 Verschiedene Ansätze, alle untergebracht in:
 
+```scala
     object HibernateUtil {
 
         private var sessionFactory: SessionFactory = null
@@ -32,6 +33,7 @@ Verschiedene Ansätze, alle untergebracht in:
         }
 
     }
+```
 
 Reflection in Scala jedoch unzureichend und nicht voll funktionsfähig.  
   
