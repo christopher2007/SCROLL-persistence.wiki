@@ -33,7 +33,41 @@ Verschiedene Ansätze, alle untergebracht in:
 
     }
 
-Reflection in Scala jedoch unzureichend und nicht voll funktionsfähig.
+Reflection in Scala jedoch unzureichend und nicht voll funktionsfähig.  
+  
+Zudem mit notwendigem Code aus dem Compartment in Scala SCROLL notwendig:  
+  
+    //val classes: List[Class[_]] = List(classOf[Person], classOf[Student])
+    val classes: List[Class[_]] = List(classOf[Person])
+    HibernateUtil.buildSessionFactory(classes)
+    val sessionF: SessionFactory = HibernateUtil.getSessionFactory
+    val session: Session = sessionF.openSession()
+
+bzw.  
+  
+    // Klassen ermitteln
+    //val classes: util.List[Class[_]] = EntityScanner.scanPackages("scroll").result
+    val classes: List[Class[_]] = List(classOf[Person], classOf[Student])
+    HibernateUtil.buildSessionFactory(classes)
+    
+    // short
+    //val session: Session = HibernateUtil.getSessionFactory.openSession()
+    
+    // long
+    val sessionF: SessionFactory = HibernateUtil.getSessionFactory
+    val session: Session = sessionF.openSession()
+    
+    session.beginTransaction()
+    val p = new Person("Heinrich")
+    p.something = "1"
+    session.save(p)
+    session.save(student)
+    session.getTransaction().commit()
+    println("FINISHED")
+    
+    HibernateUtil.shutdown()
+
+
 
 ## aus `hibernate.cfg.xml` erzeugen
 
