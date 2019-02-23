@@ -1,2 +1,2 @@
 Inhalt:
-- [SessionFactory](session-factory)
+- [alte Code-Ansätze](alte-Code-Ansätze)
