@@ -174,19 +174,10 @@ Exception in thread "main" java.lang.ClassCastException: class scroll.examples.U
 ## Ansatz 3
 
 ```java
-
+Class<?> c = rtObj.getClass();
+Field f = c.getDeclaredField("$outer");
+f.setAccessible(true);
+Compartment compartment = (Compartment) f.get(rtObj);
 ```
 
-```
-
-```
-
-## Ansatz 4
-
-```java
-
-```
-
-```
-
-```
+Auf diese Art und Weise kann das äußere Compartment ermittelt werden.
