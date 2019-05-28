@@ -3,7 +3,7 @@ Inhalt:
 - [UML Klassendiagramm](UML-Klassendiagramm)
 - Lösungsansätze (approach)
   - [Grundlage](Grundlage)
-  - [Entscheidungen der Konzeption](decisions)
+  - [Entscheidungen der Konzeption](Entscheidungen-der-Konzeption)
   - [Hürden, Probleme und Limitierungen](hurdlesProblemsLimitations)
   - [Haupt-Problem/-Kritik](mainProblem)
 - [alte Code-Ansätze](oldCodes)
