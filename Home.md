@@ -2,7 +2,7 @@ Inhalt:
 - [Installation (Anleitung)](Installation-(Anleitung))
 - [UML Klassendiagramm](UML-Klassendiagramm)
 - Lösungsansätze (approach)
-  - [Grundlage](foundation)
+  - [Grundlage](Grundlage)
   - [Entscheidungen der Konzeption](decisions)
   - [Hürden, Probleme und Limitierungen](hurdlesProblemsLimitations)
   - [Haupt-Problem/-Kritik](mainProblem)
