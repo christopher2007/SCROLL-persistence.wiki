@@ -1,5 +1,5 @@
 Inhalt:
-- [Installation (Anleitung)](installation)
+- [Installation (Anleitung)](Installation (Anleitung))
 - [UML Klassendiagramm](umlDiagramm)
 - Lösungsansätze (approach)
   - [Grundlage](foundation)
