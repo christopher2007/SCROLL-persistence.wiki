@@ -1,6 +1,6 @@
 Inhalt:
 - [Installation (Anleitung)](Installation-(Anleitung))
-- [UML Klassendiagramm](umlDiagramm)
+- [UML Klassendiagramm](UML-Klassendiagramm)
 - Lösungsansätze (approach)
   - [Grundlage](foundation)
   - [Entscheidungen der Konzeption](decisions)
