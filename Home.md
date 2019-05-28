@@ -5,5 +5,5 @@ Inhalt:
   - [Grundlage](Grundlage)
   - [Entscheidungen der Konzeption](Entscheidungen-der-Konzeption)
   - [Hürden, Probleme und Limitierungen](Hürden,-Probleme-und-Limitierungen)
-  - [Haupt-Problem/-Kritik](mainProblem)
+  - [Haupt-Problem/-Kritik](Haupt-Problem--Kritik)
 - [alte Code-Ansätze](oldCodes)
