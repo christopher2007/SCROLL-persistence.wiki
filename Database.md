@@ -20,3 +20,4 @@
 ```
 //@Column(columnDefinition = "BINARY(16)", nullable=false, unique = true) //auskommentieren
 ```
+* Informationen: https://www.convert-in.com/mysql-to-postgres-types-mapping.htm
