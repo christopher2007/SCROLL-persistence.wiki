@@ -5,12 +5,12 @@
 * Ändern der Hibernate Konfiguration **hibernate.cfg.xml**
 ```
 <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
-        <property name="hibernate.connection.url">jdbc:postgresql://localhost:*port*/*DBName*?serverTimezone=UTC</property>
-        <property name="hibernate.connection.username">*username*</property>
-        <property name="hibernate.connection.password">*password*</property>
-        <property name="hibernate.connection.autocommit">true</property>
-        <!-- SQL dialect -->
-        <property name="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</property>
+<property name="hibernate.connection.url">jdbc:postgresql://localhost:*port*/*DBName*?serverTimezone=UTC</property>
+<property name="hibernate.connection.username">*username*</property>
+<property name="hibernate.connection.password">*password*</property>
+<property name="hibernate.connection.autocommit">true</property>
+<!-- SQL dialect -->
+<property name="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</property>
 ```
 * Ändern der Hibernate Konfiguration **build.sbt**
 ```
