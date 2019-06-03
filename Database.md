@@ -11,12 +11,12 @@
         <property name="hibernate.connection.autocommit">true</property>
         <!-- SQL dialect -->
         <property name="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</property>
-´´´
+```
 * Ändern der Hibernate Konfiguration **build.sbt**
-´´´
+```
 "org.postgresql" % "postgresql" % "9.4-1200-jdbc41", //hinzufuegen
 ```
 * Ändern der Annotation in **Entity.java**
 ```
 //@Column(columnDefinition = "BINARY(16)", nullable=false, unique = true) //auskommentieren
-´´´
+```
