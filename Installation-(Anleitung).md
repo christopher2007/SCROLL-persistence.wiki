@@ -124,6 +124,12 @@ einzubinden funktioniert leider aufgrund der Erweiterung in der Compartment Klas
 Die Hibernate Konfiguration ist zu finden unter:  
 `/examples/src/main/resources/hibernate.cfg.xml`  
 
+### Datenbank Typ
+
+Standardmäßig wird MySQL verwendet. Unterstützt wird jedoch jeder relationale Datenbank Typ, der auch von Hibernate unterstützt wird.  
+Eine Anleitung für das Verwenden von PostgreSQL findet sich hier:  
+[PostgreSQL statt MySQL](Database)
+
 ### Datenbank Verbindungsdaten
 
 In der Config dringend die Datenbank Verbindungsdaten des aktuellen Systems eintragen:  
