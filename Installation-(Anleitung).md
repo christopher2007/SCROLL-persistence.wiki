@@ -128,7 +128,8 @@ Die Hibernate Konfiguration ist zu finden unter:
 
 Standardmäßig wird MySQL verwendet. Unterstützt wird jedoch jeder relationale Datenbank Typ, der auch von Hibernate unterstützt wird.  
 Eine Anleitung für das Verwenden von PostgreSQL statt MySQL befindet sich hier:  
-[PostgreSQL statt MySQL](PostgreSQL-statt-MySQL)
+>> [PostgreSQL statt MySQL](PostgreSQL-statt-MySQL)  
+Dieser Wiki Eintrag ist auch ein guter Leitfaden für die notwendigen Änderungen auf Datenbanksysteme außerhalb von MySQL und PostgreSQL, da hier alles aufgezeigt wird, was es anzupassen gilt.
 
 ### Datenbank Verbindungsdaten
 
