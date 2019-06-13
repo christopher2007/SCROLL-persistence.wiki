@@ -1,6 +1,7 @@
-# Datenbank Informationen
+# PostgreSQL statt MySQL
 
-## Umstellung zu PostgreSQL
+Um statt der relationalen Datenbank MySQL lieber PostgreSQL nutzen zu können, bitte das folgende gewissenhaft umstellen.  
+Dieser Wiki Eintrag ist auch ein guter Leitfaden für die notwendigen Änderungen auf Datenbanksysteme außerhalb von MySQL und PostgreSQL, da hier alles aufgezeigt wird, was es anzupassen gilt.
 
 In der `hibernate.cfg.xml` folgendes ändern:
 
