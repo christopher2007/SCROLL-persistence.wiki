@@ -2,7 +2,7 @@ Inhalt:
 
 - [Installation (Anleitung)](Installation-(Anleitung))
   - [Alternativen statt MySQL](Alternativen-statt-MySQL)
-- [UML Klassendiagramm](UML-Klassendiagramm)
+- [UML Diagramme](UML-Diagramme)
 - Lösungsansätze (approach)
   - [Grundlage](Grundlage)
   - [Entscheidungen der Konzeption](Entscheidungen-der-Konzeption)
